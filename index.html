@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bairla Yeshwanth | Software Engineer</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600;800&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND GLOW EFFECTS -->
+  <div class="bg-glow glow-cyan"></div>
+  <div class="bg-glow glow-gold"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="header">
+    <nav class="navbar" id="navbar">
+      <div class="logo">
+        <svg viewBox="0 0 100 140" fill="none" aria-hidden="true">
+          <path d="M25 15 V90 L50 115" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+          <path d="M50 5 V100" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+          <path d="M75 15 V90 L50 115" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="50" cy="130" r="4" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">Yesh<span class="hl-cyan">Code'S</span></span>
+      </div>
+
+      <div class="menu-toggle" id="menuToggle">
+        <span></span><span></span><span></span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-item active">Origin</a></li>
+        <li><a href="#about" class="nav-item">Competencies</a></li>
+        <li><a href="#projects" class="nav-item">Deployments</a></li>
+        <li><a href="#contact" class="nav-item">Secure Comms</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO / ORIGIN ===== -->
+  <section class="hero" id="hero">
+    <!-- Accent Background Text -->
+    <div class="hero-bg-text" aria-hidden="true">
+      <div class="marquee-bg">
+        <span>ENGINEER ARCHITECT DEVELOPER</span>
+      </div>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-main">
+        <p class="intro-code reveal-up">Namaskaram(); I am</p>
+        
+        <h1 class="main-title reveal-up delay-1">
+          Bairla<br>
+          <span class="hl-gold">Yeshwanth</span><span class="hl-cyan">.</span>
+        </h1>
+        
+        <div class="hero-bottom reveal-up delay-2">
+          <p class="sub-title">Full Stack Developer & Digital Engineer.</p>
+          <p class="build-text">Crafting <span id="typewriter"></span><span class="type-cursor">|</span></p>
+          
+          <button class="magnetic-btn btn-primary mt-2" id="viewResume" data-strength="40">
+            <span class="btn-text">View Resume</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Formal Profile Portrait -->
+      <div class="hero-visual reveal-scale delay-2">
+        <div class="portrait-container magnetic-wrap" data-strength="20">
+          <div class="portrait-inner">
+            <img src="./Yeshwanth.jpeg" alt="Bairla Yeshwanth">
+          </div>
+          <div class="portrait-accents"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERTISE / WHAT I DO ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <h2 class="section-title">01 // Competencies</h2>
+        <div class="line-decorator"></div>
+      </div>
+
+      <div class="expertise-grid">
+        <!-- Item 1 -->
+        <div class="exp-card reveal-up">
+          <div class="exp-icon"><i class="devicon-react-original"></i></div>
+          <h3 class="exp-title">React Ecosystem</h3>
+          <p class="exp-desc">Building dynamic, high-performance client-side applications with React.js using advanced hooks, context, and modern state architecture.</p>
+        </div>
+        <!-- Item 2 -->
+        <div class="exp-card reveal-up delay-1">
+          <div class="exp-icon"><i class="devicon-nodejs-plain"></i></div>
+          <h3 class="exp-title">Node & Express APIs</h3>
+          <p class="exp-desc">Architecting secure, asynchronous, and scalable RESTful APIs. Implementing robust middleware, JWT authentication, and server-side logic.</p>
+        </div>
+        <!-- Item 3 -->
+        <div class="exp-card reveal-up delay-2">
+          <div class="exp-icon"><i class="devicon-mongodb-plain"></i></div>
+          <h3 class="exp-title">MongoDB Data structures</h3>
+          <p class="exp-desc">Designing optimized NoSQL schemas, executing complex aggregation pipelines, and maintaining scalable cloud databases.</p>
+        </div>
+      </div>
+
+      <!-- Infinite Marquee Tech Stack -->
+      <div class="marquee-wrapper reveal-up delay-1">
+        <div class="marquee">
+          <div class="marquee-content">
+            <i class="devicon-html5-plain"></i>
+            <i class="devicon-css3-plain"></i>
+            <i class="devicon-javascript-plain"></i>
+            <i class="devicon-react-original"></i>
+            <i class="devicon-nodejs-plain"></i>
+            <i class="devicon-express-original"></i>
+            <i class="devicon-mongodb-plain"></i>
+            <i class="devicon-tailwindcss-plain"></i>
+            <i class="devicon-github-original"></i>
+            <i class="devicon-git-plain"></i>
+            <i class="devicon-cplusplus-plain"></i>
+            <i class="devicon-typescript-plain"></i>
+            <i class="devicon-figma-plain"></i>
+          </div>
+          <!-- Duplicate for seamless scroll -->
+          <div class="marquee-content" aria-hidden="true">
+            <i class="devicon-html5-plain"></i>
+            <i class="devicon-css3-plain"></i>
+            <i class="devicon-javascript-plain"></i>
+            <i class="devicon-react-original"></i>
+            <i class="devicon-nodejs-plain"></i>
+            <i class="devicon-express-original"></i>
+            <i class="devicon-mongodb-plain"></i>
+            <i class="devicon-tailwindcss-plain"></i>
+            <i class="devicon-github-original"></i>
+            <i class="devicon-git-plain"></i>
+            <i class="devicon-cplusplus-plain"></i>
+            <i class="devicon-typescript-plain"></i>
+            <i class="devicon-figma-plain"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <h2 class="section-title">02 // Deployments</h2>
+        <div class="line-decorator"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal-up">
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-year">2024</span>
+              <span class="project-category">Full Stack Platform</span>
+            </div>
+            <h3 class="project-name">Online Auction System</h3>
+            <p class="project-summary">A real-time auction platform enabling users to bid dynamically, track live updates, and experience seamless encrypted transactions via WebSockets.</p>
+            <div class="project-tech">
+              <span>React</span> • <span>Node.js</span> • <span>Express</span> • <span>MongoDB</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="pro-link"><span class="pro-link-text">View Live</span><i class="fas fa-arrow-right"></i></a>
+              <a href="#" class="pro-link secondary"><span class="pro-link-text">Source Code</span><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-visual tilt-effect">
+            <div class="pro-browser">
+              <div class="pro-browser-header">
+                <div class="pro-dots">
+                  <span class="mac-dot red"></span>
+                  <span class="mac-dot yellow"></span>
+                  <span class="mac-dot green"></span>
+                </div>
+                <div class="pro-url-bar">
+                  <i class="fas fa-lock" style="font-size: 10px; margin-right: 6px; opacity: 0.7;"></i>
+                  <span>app.auction.com</span>
+                </div>
+              </div>
+              <div class="pro-image-wrapper">
+                <img src="./auction.png" alt="Auction Project" class="pro-img parallax-img">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal-up delay-1">
+          <div class="project-visual tilt-effect">
+            <div class="pro-browser">
+              <div class="pro-browser-header">
+                <div class="pro-dots">
+                  <span class="mac-dot red"></span>
+                  <span class="mac-dot yellow"></span>
+                  <span class="mac-dot green"></span>
+                </div>
+                <div class="pro-url-bar">
+                  <i class="fas fa-lock" style="font-size: 10px; margin-right: 6px; opacity: 0.7;"></i>
+                  <span>pipeline.dash.dev</span>
+                </div>
+              </div>
+              <div class="pro-image-wrapper">
+                <img src="./cicd.png" alt="CI/CD Dashboard" class="pro-img parallax-img">
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-year">2024</span>
+              <span class="project-category">DevOps Dashboard</span>
+            </div>
+            <h3 class="project-name">CI/CD Pipeline Tracker</h3>
+            <p class="project-summary">An advanced, developer-centric dashboard designed to monitor integration pipelines, trace deployment analytics, and visualize deep build metrics in real-time.</p>
+            <div class="project-tech">
+              <span>React</span> • <span>Express</span> • <span>MongoDB</span> • <span>GitHub API</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="pro-link"><span class="pro-link-text">View Live</span><i class="fas fa-arrow-right"></i></a>
+              <a href="#" class="pro-link secondary"><span class="pro-link-text">Source Code</span><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT (PRO TERMINAL) ===== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <h2 class="section-title">03 // Secure Comms</h2>
+        <div class="line-decorator"></div>
+      </div>
+
+      <div class="terminal-shell reveal-up delay-1 tilt-effect">
+        <div class="term-header">
+          <div class="term-actions">
+            <div class="term-btn cl"></div>
+            <div class="term-btn mi"></div>
+            <div class="term-btn mx"></div>
+          </div>
+          <div class="term-title">yesh_admin_protocol — ssh</div>
+        </div>
+        
+        <div class="term-body" id="termBody">
+          <div class="term-output" id="terminalOutput">
+            <div class="term-line"><span class="term-prompt">yesh@system:~$</span> <span class="term-cmd">./start_comms.sh --secure</span></div>
+            <div class="term-line info">[SYS] Handshake established. 256-bit encryption active.</div>
+            <div class="term-line info">[SYS] Awaiting input stream...</div>
+            <div class="term-line">&nbsp;</div>
+          </div>
+
+          <form id="contactForm" class="term-form" autocomplete="off">
+            <div class="term-step active" data-step="1">
+              <div class="term-input-row">
+                <span class="term-prompt">yesh@system:~$</span>
+                <span class="term-label">req_identity:</span>
+                <input type="text" id="user_name" name="user_name" required class="t-input" placeholder="e.g. John Doe">
+              </div>
+            </div>
+            
+            <div class="term-step" data-step="2">
+              <div class="term-input-row">
+                <span class="term-prompt">yesh@system:~$</span>
+                <span class="term-label">req_email:</span>
+                <input type="email" id="user_email" name="user_email" required class="t-input" placeholder="john@example.com">
+              </div>
+            </div>
+            
+            <div class="term-step" data-step="3">
+              <div class="term-input-row">
+                <span class="term-prompt">yesh@system:~$</span>
+                <span class="term-label">req_phone:</span>
+                <input type="tel" id="user_phone" name="user_phone" required class="t-input" placeholder="+1 234 567 8900">
+              </div>
+            </div>
+            
+            <div class="term-step" data-step="4">
+              <div class="term-input-row">
+                <span class="term-prompt">yesh@system:~$</span>
+                <span class="term-label">verify_transmit:</span>
+                <div class="term-radio-group">
+                  <input type="radio" id="yes" name="confirm" value="yes" required>
+                  <label for="yes">[Y] YES</label>
+                  <input type="radio" id="no" name="confirm" value="no">
+                  <label for="no">[N] NO</label>
+                </div>
+              </div>
+            </div>
+            
+            <div class="term-step" data-step="5">
+              <div class="term-input-row term-submit-row">
+                <span class="term-prompt">yesh@system:~$</span>
+                <button type="submit" class="term-exec-btn magnetic-btn" data-strength="20">
+                  <span>./execute_transmission</span>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div id="formResponse" class="term-response"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="custom-cursor focus" aria-hidden="true">
+    <svg viewBox="0 0 100 220">
+      <polygon points="50,0 60,40 50,30 40,40" fill="#FACC15"/>
+      <path d="M30 20 Q15 60 35 80" stroke="#FACC15" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M70 20 Q85 60 65 80" stroke="#FACC15" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <line x1="50" y1="70" x2="30" y2="80" stroke="#FACC15" stroke-width="3"/>
+      <line x1="50" y1="70" x2="70" y2="80" stroke="#FACC15" stroke-width="3"/>
+      <rect x="48" y="80" width="4" height="90" fill="#FACC15"/>
+      <circle cx="50" cy="185" r="5" fill="#FACC15"/>
+    </svg>
+  </div>
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
